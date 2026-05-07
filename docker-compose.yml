@@ -1,0 +1,9 @@
+# Docker compose for task management API.
+version: "3.9"
+services:
+  api:
+    build: .
+    ports:
+      - "46319:46319"
+    env_file:
+      - .env_82208fe9-f12e-4e68-b91a-019ca6d345c9
