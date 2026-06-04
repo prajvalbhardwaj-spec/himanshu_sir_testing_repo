@@ -1,6 +1,6 @@
 # API test for auth endpoints.
 from dotenv import load_dotenv
-load_dotenv('.env_82208fe9-f12e-4e68-b91a-019ca6d345c9', override=True)
+load_dotenv('.env_91575286-810f-40a8-a720-fdae957cd4e9', override=True)
 
 import asyncio
 import json
@@ -18,7 +18,7 @@ def run_curl(args: list[str]) -> subprocess.CompletedProcess:
 
 
 def main() -> int:
-    base_url = os.getenv("BASE_URL", "http://localhost:46319")
+    base_url = os.getenv("BASE_URL", "http://localhost:55338")
     email = f"user_{uuid.uuid4().hex[:8]}@example.com"
     password = "TestPassword123!"
 

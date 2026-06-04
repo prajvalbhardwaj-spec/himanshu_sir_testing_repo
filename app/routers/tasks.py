@@ -9,7 +9,7 @@ from app.database import get_db
 from app.models import Task, User
 from app.schemas import TaskCreate, TaskRead, TaskUpdate
 
-load_dotenv('.env_82208fe9-f12e-4e68-b91a-019ca6d345c9', override=True)
+load_dotenv('.env_91575286-810f-40a8-a720-fdae957cd4e9', override=True)
 
 router = APIRouter(prefix="/tasks", tags=["tasks"])
 

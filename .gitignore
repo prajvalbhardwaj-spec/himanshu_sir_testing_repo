@@ -38,6 +38,9 @@ htmlcov/
 *.log
 server_logs.md
 
+# Code index
+.code_index/
+
 # Reports / generated files
 *.xlsx
 *.csv
