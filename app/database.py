@@ -6,11 +6,11 @@ from dotenv import load_dotenv
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
 from sqlalchemy.orm import DeclarativeBase
 
-load_dotenv('.env_82208fe9-f12e-4e68-b91a-019ca6d345c9', override=True)
+load_dotenv('.env_8a3d45ce-8c68-4c6f-9d35-ed7dac2b0d71', override=True)
 
 DATABASE_URL = os.getenv(
     "DATABASE_URL",
-    "postgresql+asyncpg://myuser:mypassword@localhost:5432/gen_97f94450d0",
+    "postgresql+asyncpg://mac:1234@localhost:5432/gen_b871f22ccf",
 )
 
 engine = create_async_engine(DATABASE_URL, echo=False, future=True)
