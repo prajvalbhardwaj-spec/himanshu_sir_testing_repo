@@ -8,7 +8,7 @@ from app.core.security import get_password_hash
 from app.database import AsyncSessionLocal, Base, engine
 from app.models import PriorityLevel, Task, User
 
-load_dotenv('.env_82208fe9-f12e-4e68-b91a-019ca6d345c9', override=True)
+load_dotenv('.env_5ebb87b6-64fd-44aa-a101-7a1b49d7b84d', override=True)
 
 
 async def seed() -> None:
