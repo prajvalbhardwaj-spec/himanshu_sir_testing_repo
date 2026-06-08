@@ -10,3 +10,6 @@ python-dotenv
 bcrypt==4.0.1
 greenlet
 email-validator
+langchain
+langchain-openai
+openai
