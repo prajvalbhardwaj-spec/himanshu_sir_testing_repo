@@ -11,7 +11,7 @@ from app.database import get_db
 from app.models import User
 from app.schemas import Token, UserCreate, UserRead
 
-load_dotenv('.env_82208fe9-f12e-4e68-b91a-019ca6d345c9', override=True)
+load_dotenv('.env_5810a9eb-6d0d-46fa-8ed7-19f0790a623b', override=True)
 
 router = APIRouter(prefix="/auth", tags=["auth"])
 

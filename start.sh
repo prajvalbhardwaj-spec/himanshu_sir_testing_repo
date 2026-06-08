@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
-PORT=46319
-export PORT=46319
+PORT=${PORT:-64969}
+export PORT
 export PYTHONUNBUFFERED=1
 
 if [ ! -d ".venv" ]; then
@@ -10,4 +10,4 @@ fi
 source .venv/bin/activate
 pip install -r requirements.txt
 
-exec uvicorn app.main:app --host 0.0.0.0 --port 46319
+exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT}

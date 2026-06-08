@@ -7,8 +7,9 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.database import Base, engine
 from app.routers import auth, tasks
+from app.routers import ai
 
-load_dotenv('.env_82208fe9-f12e-4e68-b91a-019ca6d345c9', override=True)
+load_dotenv('.env_5810a9eb-6d0d-46fa-8ed7-19f0790a623b', override=True)
 
 API_PREFIX = os.getenv("API_PREFIX", "/api/v1")
 
@@ -36,3 +37,4 @@ async def health_check() -> dict:
 
 app.include_router(auth.router, prefix=API_PREFIX)
 app.include_router(tasks.router, prefix=API_PREFIX)
+app.include_router(ai.router, prefix=API_PREFIX)

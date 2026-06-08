@@ -7,7 +7,7 @@ from pydantic import BaseModel, ConfigDict, EmailStr
 
 from app.models import PriorityLevel
 
-load_dotenv('.env_82208fe9-f12e-4e68-b91a-019ca6d345c9', override=True)
+load_dotenv('.env_5810a9eb-6d0d-46fa-8ed7-19f0790a623b', override=True)
 
 
 class Token(BaseModel):
@@ -57,3 +57,15 @@ class TaskRead(TaskBase):
     user_id: int
     created_at: datetime
     updated_at: Optional[datetime] = None
+
+
+class DescriptionImproveRequest(BaseModel):
+    description: str
+    project_name: Optional[str] = None
+    goals: Optional[str] = None
+    target_audience: Optional[str] = None
+    tone: Optional[str] = None
+
+
+class DescriptionImproveResponse(BaseModel):
+    improved_description: str

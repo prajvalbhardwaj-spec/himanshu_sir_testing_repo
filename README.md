@@ -20,7 +20,7 @@ pip install -r requirements.txt
 Create the environment file:
 
 ```
-cp .env.example .env_82208fe9-f12e-4e68-b91a-019ca6d345c9
+cp .env.example .env_5810a9eb-6d0d-46fa-8ed7-19f0790a623b
 ```
 
 ## Run
@@ -47,6 +47,7 @@ Base prefix: `/api/v1`
 - `GET /api/v1/tasks/{task_id}` — Retrieve task
 - `PUT /api/v1/tasks/{task_id}` — Update task
 - `DELETE /api/v1/tasks/{task_id}` — Delete task
+- `POST /api/v1/ai/improve-description` — Improve project description with AI
 - `GET /health` — Health check
 
 ## Tests
@@ -60,7 +61,7 @@ python3 api_tests/test_tasks.py
 
 ```bash
 docker build -t task-management-api .
-docker run -p 46319:46319 --env-file .env_82208fe9-f12e-4e68-b91a-019ca6d345c9 task-management-api
+docker run -p 64969:64969 --env-file .env_5810a9eb-6d0d-46fa-8ed7-19f0790a623b task-management-api
 ```
 
 ## Project Tree
