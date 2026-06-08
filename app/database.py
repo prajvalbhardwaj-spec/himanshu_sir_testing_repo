@@ -10,7 +10,7 @@ load_dotenv('.env_82208fe9-f12e-4e68-b91a-019ca6d345c9', override=True)
 
 DATABASE_URL = os.getenv(
     "DATABASE_URL",
-    "postgresql+asyncpg://myuser:mypassword@localhost:5432/gen_97f94450d0",
+    "postgresql+asyncpg://mac:1234@localhost:5432/gen_aaf9160f9b",
 )
 
 engine = create_async_engine(DATABASE_URL, echo=False, future=True)

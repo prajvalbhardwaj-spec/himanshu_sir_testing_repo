@@ -48,3 +48,6 @@ server_logs.md
 # Database
 *.db
 *.sqlite3
+
+# Code index (local tool artifact — do not commit)
+.code_index/
